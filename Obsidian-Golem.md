@@ -1,5 +1,5 @@
 # OBSIDIAN GOLEM  
-## STATS  
+## Stats
 HEALTH: 190 HP  
 
 SPEED: 0.15  
@@ -8,7 +8,7 @@ KNOCKBACK RESISTANCE: 2
 
 ATTACK DAMAGE: 15  
 
-## INFO  
+## Info
 A very slow golem, he likes to take things slow, if you know what I mean... 
 He'll spawn in villages randomly, too, so you don't even need to craft him!  
 
