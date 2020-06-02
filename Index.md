@@ -1,0 +1,1 @@
+This page has a list of golems and link to their wiki page.
