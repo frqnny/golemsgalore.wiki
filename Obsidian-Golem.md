@@ -1,4 +1,4 @@
-# QUARTZ GOLEM  
+# Obsidian GOLEM  
 ## STATS  
 HEALTH: 190 HP  
 
