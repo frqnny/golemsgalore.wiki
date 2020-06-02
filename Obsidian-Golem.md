@@ -1,4 +1,4 @@
-# Obsidian GOLEM  
+# OBSIDIAN GOLEM  
 ## STATS  
 HEALTH: 190 HP  
 
