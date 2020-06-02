@@ -1,6 +1,6 @@
 # NETHERITE GOLEM  
 
-## STATS  
+## Stats  
 
 HEALTH: 450 HP  
 
@@ -10,7 +10,7 @@ KNOCKBACK RESISTANCE: 1.1D
 
 ATTACK DAMAGE: 30  
 
-## INFO
+## Info  
 This COSTY golem is a sign of power, a sign of greatness! This *really* should be your #1 golem use. Yep.
 
 Totally.  
