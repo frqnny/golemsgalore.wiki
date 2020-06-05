@@ -12,4 +12,5 @@ Naturally, iron golems, as well as our mod's golems, spawn randomly in villages.
 [Click here to go to the Index!](https://github.com/franiscoder/golemsgalore/wiki/Index)
 
 ### Config
-The config allows you to change default attributes of golems, which include health, speed, and other things. This will allow you to create a more balanced game at your wish. Please comment on the CurseForge project about feedback on default attributes so we can provide a better experience!
+The config allows you to change default attributes of golems, which include health, speed, and other things. This will allow you to create a more balanced game at your wish. Please comment on the CurseForge project about feedback on default attributes so we can provide a better experience!  
+We also provide some performance settings. 
