@@ -5,6 +5,9 @@ Here, you can view golems through either the index or on the right of the screen
 
 Golems are organized into either "Normal" or "Special" Categories. Normal golems will just have different health, armor, and attack damage and are made of one element, but "special" golems have special abilities such as lasers and special targets that will allow you to have various interesting mechanisms to develop the best defenses for your villages, houses, and bases. 
 
+### How to get a golem soul
+Naturally, iron golems, as well as our mod's golems, spawn randomly in villages. If you find "original" golems, aka Iron Golems, bring three bottles and right-click the iron golem three times. You must do it three times because once you steal part of his soul, he will attack you. Right-clicking a modded golem will kill it instantly as they are "clones" of the "original" golem. 
+
 ### Index
 [Click here to go to the Index!](https://github.com/franiscoder/golemsgalore/wiki/Index)
 
